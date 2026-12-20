@@ -28,7 +28,7 @@ Applied LangGraph, Claude Code, MCP, and LLM pipelines to real production workfl
 | Area | Stack / Tools | Measured Impact |
 | --- | --- | --- |
 | AI Workflows | Claude API · n8n · MCP Server | Cut report drafting time by 85% |
-| Legacy Migration | LangGraph · Generation & Verification Agents | Migrated 22+ WebForms systems to .NET + React (5–10× faster) |
+| Legacy Migration | LangGraph · Generation & Verification Agents | Migrated two WebForms systems to .NET + React (5–10× faster) |
 | AI Coding Tooling | Claude Code · Custom Skills & Snippets | Reduced repetitive coding & input effort by 60–70% |
 | Team Enablement | Internal AI Training (2025–) | Raised team AI adoption from 0% to 65%+ |
 | Documentation | Claude API · LangChain | Reduced documentation effort by 90% |
@@ -55,7 +55,7 @@ Applied LangGraph, Claude Code, MCP, and LLM pipelines to real production workfl
 - Built and operated enterprise & university administration systems across **10+ institutions** (2.5–7× faster screen response, security audit remediation)
 - Designed and led **ProjectHub** (1,224 commits): AI meeting transcription/action-item pipeline, HubBot room-booking agent, and Work Log MCP
 - Developed an ARKit 3D dental recognition iOS app (±0.1mm precision)
-- Built AI legacy-migration pipeline (LangGraph orchestrator moving 22+ WebForms systems to .NET + React)
+- Built AI legacy-migration pipeline (LangGraph orchestrator moving two WebForms systems to .NET + React)
 - Led company-wide AI training, raising team AI adoption from 0% to 65%+
 
 ---
