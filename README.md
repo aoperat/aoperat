@@ -28,24 +28,25 @@ Applied LangGraph, Claude Code, MCP, and LLM pipelines to real production workfl
 | Area | Stack / Tools | Measured Impact |
 | --- | --- | --- |
 | AI Workflows | Claude API · n8n · MCP Server | Cut report drafting time by 85% |
-| Legacy Migration | LangGraph · Generation & Verification Agents | Migrated two WebForms systems to .NET + React (5–10× faster) |
+| Legacy Migration | LangGraph · Generation & Verification Agents | Migrated two WebForms systems to .NET + React |
 | AI Coding Tooling | Claude Code · Custom Skills & Snippets | Reduced repetitive coding & input effort by 60–70% |
 | Team Enablement | Internal AI Training (2025–) | Raised team AI adoption from 0% to 65%+ |
 | Documentation | Claude API · LangChain | Reduced documentation effort by 90% |
 
 ---
 
-## 🚀 Selected Public Projects
+## 🚀 Selected Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| 🔁 **[migration-harness](https://github.com/aoperat/migration-harness)** | AI harness that migrates legacy WebForms screens to React/.NET, with deterministic gates, auto-repair loops, verifier agents, 493 tests, and a runnable demo | Python · LangGraph · Claude Code |
 | 🍱 **centumbob** | Automated weekly cafeteria menu aggregator from blogs/KakaoTalk channels with Telegram alerts | Node.js · React · Supabase · GPT-4o · n8n |
-| 📄 **docmng** | AI documentation tool generating architecture diagrams, API docs, and DB schemas from repos | Next.js · TypeScript · Claude API · Drizzle ORM |
+| 📄 **docmng** (private) | AI documentation tool generating architecture diagrams, API docs, and DB schemas from repos | Next.js · TypeScript · Claude API · Drizzle ORM |
 | 🗂️ **MyWorkona** | Chrome tab workspace manager with save, restore, search, and Google sync | Chrome Extension · React 18 · TypeScript · Vite |
-| ⌨️ **NEWDP** | Windows productivity suite (clipboard manager, hotstrings, SQL helpers, Notion alerts) | AutoHotkey v2 · Python · Windows |
-| 🔖 **webmem** | Browser extension for saving, highlighting, and searching web page notes | Chrome Extension · JavaScript · IndexedDB |
+| ⌨️ **NEWDP** (private) | Windows productivity suite (clipboard manager, hotstrings, SQL helpers, Notion alerts) | AutoHotkey v2 · Python · Windows |
+| 🔖 **webmem** (private) | Browser extension for saving, highlighting, and searching web page notes | Chrome Extension · JavaScript · IndexedDB |
 | ☯️ **Saju AI** | Traditional Korean fortune-telling engine paired with LLM interpretation | Next.js · FastAPI · Claude API |
-| 📋 **iESS** | University satisfaction survey system with automated AI analysis reports | Next.js · Prisma · Claude API · MSSQL |
+| 📋 **iESS** (private) | University satisfaction survey system with automated AI analysis reports | Next.js · Prisma · Claude API · MSSQL |
 
 ---
 
