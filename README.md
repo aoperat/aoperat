@@ -3,7 +3,7 @@
 **Senior Full-Stack & AI Agent Engineer**  
 Building end-to-end systems—from workflow design and AI agent orchestration to production deployment.
 
-[Portfolio (EN)](https://aoperat.github.io/portfolio/en/) · [LinkedIn](https://www.linkedin.com/in/jonghwan-lee-dev) · [Email](mailto:aoperat@gmail.com) · Busan, South Korea
+[Portfolio (EN)](https://iftwice.com/portfolio/?lang=en) · [LinkedIn](https://www.linkedin.com/in/jonghwan-lee-dev) · [Email](mailto:aoperat@gmail.com) · Busan, South Korea
 
 ---
 
